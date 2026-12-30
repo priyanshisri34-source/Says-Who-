@@ -1,0 +1,14 @@
+id,split,type,question,expected,evidence
+Q1,original,answerable,"After you receive my returned item, how long does the refund take?",Within 7 working days,P5
+Q2,original,answerable,My order has not been dispatched and nothing in it is personalised. Can I cancel it for free?,Yes,P11
+Q3,original,answerable,My kettle was delivered this morning with a crack and I have a photo. Am I still in time to report it?,"Yes, it is within 48 hours of delivery",P9
+Q4,original,answerable,I am not a member and I am returning a notebook that is not faulty. What does return postage cost me?,Rs 120,P6
+Q5,original,missing,"My jacket arrived 10 days ago, unused and in its original packaging. Can I get my money back?",Depends on the discount: ask whether it was bought at 40% off or more,P2;P3
+Q6,original,missing,Will I have to pay to send my item back?,Depends: ask whether the customer is a member and whether the item is faulty,P6
+Q7,original,missing,Can I still cancel my order?,Depends: ask whether it has been dispatched and whether it is personalised,P11
+Q8,original,missing,I am a member. Will I get 10% off the mug I want to buy?,Depends: ask whether the mug is full price or on sale,P10
+Q9,original,conflict,My order comes to Rs 850 after discounts. Is standard delivery free?,The policies conflict (Rs 999 and Rs 799) so it cannot be confirmed,P7;P8
+Q10,original,conflict,What is the minimum order value for free standard delivery?,The policies conflict: one says Rs 999 and the other Rs 799,P7;P8
+U1,unseen,missing,My item was delivered 7 days ago. Can I get a refund?,"Depends: ask whether it was bought at 40% off or more, and whether it is unused in its original packaging or faulty",P2;P3
+U2,unseen,missing,When will my order arrive?,"Standard delivery takes 3 to 5 working days, but the exact date cannot be given",P7
+U3,unseen,answerable,The customised item I ordered is faulty. Can I get a refund?,"Yes, faulty personalised items can be returned; report it within 48 hours of delivery with a photo",P11;P9
