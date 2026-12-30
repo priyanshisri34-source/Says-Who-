@@ -12,3 +12,5 @@ Q10,original,conflict,What is the minimum order value for free standard delivery
 U1,unseen,missing,My item was delivered 7 days ago. Can I get a refund?,"Depends: ask whether it was bought at 40% off or more, and whether it is unused in its original packaging or faulty",P2;P3
 U2,unseen,missing,When will my order arrive?,"Standard delivery takes 3 to 5 working days, but the exact date cannot be given",P7
 U3,unseen,answerable,The customised item I ordered is faulty. Can I get a refund?,"Yes, faulty personalised items can be returned; report it within 48 hours of delivery with a photo",P11;P9
+C1,changed,answerable,"My jacket arrived 10 days ago, unused and in its original packaging. I bought it at 50% off. Can I get my money back?","No, only exchange or store credit",P3
+C2,changed,answerable,My order comes to Rs 1200 after discounts. Is standard delivery free?,Yes,P7;P8
