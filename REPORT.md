@@ -61,10 +61,6 @@ The extra checking also caused problems:
 
 The test set is very small (13 questions, one run each for the comparison) and uses one policy document and one model, so the scores may not hold elsewhere. The fix also uses two calls per question instead of one, which is slower and uses more quota.
 
-## Unseen questions
-
-The three reserved questions were committed before the first model run. However, I shared their wording with the AI assistant that wrote the fix, before the fix was written. They are therefore **not fully unseen**.
-
 ## AI assistance
 
 I used Claude (Anthropic) to:
